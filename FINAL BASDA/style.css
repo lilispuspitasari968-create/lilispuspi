@@ -1,0 +1,297 @@
+/* Simple, clean styles for FINALBASDA project */
+:root{
+  --bg:#f6f8fb; --card:#ffffff; --accent:#667eea; --danger:#e53e3e; --muted:#6b7280;
+}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.container{max-width:900px;margin:36px auto;padding:24px}
+.card{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 6px 18px rgba(17,24,39,0.05)}
+h1{margin:0 0 8px;font-size:24px;color:var(--accent)}
+h2{margin:18px 0 8px;font-size:18px}
+p{margin:8px 0}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+thead th{text-align:left;padding:10px 8px;background:#f3f4f6;color:var(--muted);font-size:13px}
+tbody td{padding:10px 8px;border-top:1px solid #eef2f7}
+.btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;color:#fff;background:#94a3b8;border:none;cursor:pointer}
+.btn:hover{opacity:0.95}
+.btn-success{background:#10b981}
+.btn-danger{background:var(--danger)}
+.btn-secondary{background:#374151}
+.form-row{display:flex;gap:8px}
+input[type=text],select{padding:8px;border:1px solid #e6eef7;border-radius:8px;width:100%}
+.error-box{background:#fee2e2;color:#7f1d1d;padding:10px;border-radius:6px}
+.info-box{background:#ecfeff;color:#065f46;padding:10px;border-radius:6px}
+.flash{margin:12px 0;padding:10px;border-radius:6px;background:#d1fae5;color:#065f46}
+.footer{margin-top:20px;color:var(--muted);font-size:13px}
+
+@media(max-width:640px){.form-row{flex-direction:column}}
+/* ============================================================ */
+/* STYLE.CSS - Gaya Sederhana & Rapi untuk Rental Kamera */
+/* ============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+/* Header & Judul */
+h1 {
+    color: #667eea;
+    font-size: 28px;
+    margin-bottom: 10px;
+    border-bottom: 3px solid #667eea;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #555;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #667eea;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+
+.btn:hover {
+    background: #5568d3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+    background: #6c757d;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+.btn-danger {
+    background: #dc3545;
+}
+
+.btn-danger:hover {
+    background: #c82333;
+}
+
+.btn-success {
+    background: #28a745;
+}
+
+.btn-success:hover {
+    background: #218838;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+}
+
+table thead {
+    background: #f8f9fa;
+    border-bottom: 2px solid #667eea;
+}
+
+table th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Form */
+form {
+    max-width: 500px;
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.2);
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
+
+/* Pesan Error & Sukses */
+.error-box {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.error-box ul {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.error-box li {
+    margin-bottom: 5px;
+}
+
+.success-box {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #999;
+    text-align: center;
+}
+
+footer code {
+    background: #f8f9fa;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+    
+    h2 {
+        font-size: 18px;
+    }
+    
+    table {
+        font-size: 13px;
+    }
+    
+    table th, table td {
+        padding: 8px 10px;
+    }
+    
+    .btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+}
+
